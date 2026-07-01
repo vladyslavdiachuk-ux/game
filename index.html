@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="color-scheme" content="light only" />
+    <link rel="icon" type="image/png" href="./icon.png" />
+    <link rel="apple-touch-icon" href="./icon.png" />
+    <title>ASMR Ice Cream</title>
+    <style>
+      /* touch-action / overscroll-behavior / user-select / callout: подавляем
+         нативные browser-жесты, которые ломают игровой UX:
+         - pull-to-refresh (свайп вниз на Android Chrome → перезагрузка страницы);
+         - double-tap zoom (палец дважды → весь UI прыгает);
+         - long-press context menu / выделение текста / iOS callout-popover.
+         Это игра, не текстовый контент — выделять и зумить нечего. */
+      html, body {
+        margin: 0; padding: 0; background: #000; overflow: hidden; height: 100%;
+        touch-action: none;
+        overscroll-behavior: none;
+        -webkit-user-select: none; user-select: none;
+        -webkit-touch-callout: none;
+      }
+      #game-root { position: fixed; inset: 0; touch-action: none; }
+
+      /* Brand splash — Qplaze-логотип на чёрном, видимый моментально при
+         парсинге HTML (до запуска JS, до загрузки чанков PixiJS, до любого
+         fetch-а ассетов). Это первое, что видит игрок. Скрывается из main.ts
+         когда и Pixi готов, и preload завершён, и прошёл min-brand-time. */
+      #qplaze-splash {
+        position: fixed; inset: 0; background: #000; z-index: 100;
+        display: flex; align-items: center; justify-content: center;
+        opacity: 1; transition: opacity 400ms ease-out;
+      }
+      #qplaze-splash.hide { opacity: 0; pointer-events: none; }
+      #qplaze-splash img {
+        width: min(56vmin, 612px); height: auto; display: block;
+        user-select: none; -webkit-user-drag: none;
+      }
+
+      /* prod-strip */
+      #boot-error {
+        position: fixed; inset: 0; padding: 16px; overflow: auto;
+        font: 12px/1.4 monospace; color: #f55; background: #111;
+        white-space: pre-wrap; display: none; z-index: 9999;
+      }
+      /* /prod-strip */
+    </style>
+  </head>
+  <body>
+    <div id="game-root"></div>
+    <div id="qplaze-splash">
+      <img src="./common/qplaze-logo.png" alt="Qplaze" />
+    </div>
+    <!-- prod-strip -->
+    <pre id="boot-error"></pre>
+    <script>
+      // Boot diagnostics для dev / remote mobile / webview без DevTools. В production
+      // вырезается build-step'ом (scripts/build-game.ts → strip prod-strip markers):
+      // партнёрский билд должен оставаться чёрным экраном вместо красной портянки
+      // stack-trace'а если что-то упало.
+      //
+      // Никаких таймеров "canvas не появился за N секунд" тут нет: на медленной
+      // сети рендерер-chunks качаются дольше любого разумного N, а фальшивый
+      // overlay закрывает ещё-не-готовый canvas и создаёт иллюзию поломки.
+      (function () {
+        var box = document.getElementById('boot-error');
+        function show(label, detail) {
+          box.style.display = 'block';
+          box.textContent += '[' + label + '] ' + detail + '\n\n';
+        }
+        window.addEventListener('error', function (e) {
+          show('error', (e.message || '') + '\n' + (e.filename || '') + ':' + (e.lineno || '') + '\n' + (e.error && e.error.stack || ''));
+        });
+        window.addEventListener('unhandledrejection', function (e) {
+          var r = e.reason;
+          show('unhandledrejection', (r && (r.stack || r.message)) || String(r));
+        });
+      })();
+    </script>
+    <!-- /prod-strip -->
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

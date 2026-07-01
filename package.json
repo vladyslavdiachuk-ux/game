@@ -1,0 +1,16 @@
+{
+  "name": "asmr-ice-cream",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "tsx ../tools/asset-tools/build-atlases.ts",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@pixi/ui": "^2.1.0",
+    "@qplaze/framework": "workspace:*",
+    "pixi.js": "^8.2.0"
+  }
+}

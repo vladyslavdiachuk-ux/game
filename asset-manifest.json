@@ -1,0 +1,449 @@
+{
+  "totalBytes": 9076316,
+  "totalUsedBytes": 7873665,
+  "assets": [
+    {
+      "path": "audio/applause.mp3",
+      "size": 94345,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts"
+      ]
+    },
+    {
+      "path": "audio/berry-drop.mp3",
+      "size": 9903,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts"
+      ]
+    },
+    {
+      "path": "audio/chocolate-drops.mp3",
+      "size": 84635,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts"
+      ]
+    },
+    {
+      "path": "audio/click.mp3",
+      "size": 18345,
+      "used": true,
+      "sources": [
+        "config: game/game.config.json"
+      ]
+    },
+    {
+      "path": "audio/coin.mp3",
+      "size": 7700,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts",
+        "code: game/src/ui/MenuFloaters.ts"
+      ]
+    },
+    {
+      "path": "audio/extrusion-end.mp3",
+      "size": 16041,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts"
+      ]
+    },
+    {
+      "path": "audio/extrusion-loop.mp3",
+      "size": 77097,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts"
+      ]
+    },
+    {
+      "path": "audio/extrusion-start.mp3",
+      "size": 12009,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts"
+      ]
+    },
+    {
+      "path": "audio/game-music.mp3",
+      "size": 1120018,
+      "used": true,
+      "sources": [
+        "code: game/src/screens/GameScene.ts"
+      ]
+    },
+    {
+      "path": "audio/impact.mp3",
+      "size": 10231,
+      "used": true,
+      "sources": [
+        "code: game/src/ui/MenuFloaters.ts"
+      ]
+    },
+    {
+      "path": "audio/menu-music.mp3",
+      "size": 3103544,
+      "used": true,
+      "sources": [
+        "code: game/src/screens/MainMenuScreen.ts",
+        "config: game/game.config.json"
+      ]
+    },
+    {
+      "path": "audio/pop-1.mp3",
+      "size": 10203,
+      "used": true,
+      "sources": [
+        "code: game/src/ui/MenuFloaters.ts"
+      ]
+    },
+    {
+      "path": "audio/pop-2.mp3",
+      "size": 10203,
+      "used": true,
+      "sources": [
+        "code: game/src/ui/MenuFloaters.ts"
+      ]
+    },
+    {
+      "path": "audio/pop-3.mp3",
+      "size": 10203,
+      "used": true,
+      "sources": [
+        "code: game/src/ui/MenuFloaters.ts"
+      ]
+    },
+    {
+      "path": "audio/wafel-stick-drop.mp3",
+      "size": 10839,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts"
+      ]
+    },
+    {
+      "path": "audio/wow.mp3",
+      "size": 38443,
+      "used": true,
+      "sources": [
+        "code: game/src/audio/IceCreamSfx.ts"
+      ]
+    },
+    {
+      "path": "common/game-logo.png",
+      "size": 1520530,
+      "used": true,
+      "sources": [
+        "code: game/src/main.ts",
+        "layout: game/layouts/loading.layout.json",
+        "layout: game/layouts/main-menu.layout.json"
+      ]
+    },
+    {
+      "path": "common/qplaze-logo.png",
+      "size": 24330,
+      "used": true,
+      "sources": [
+        "code: game/src/main.ts",
+        "code: game/src/popups/InfoPopup.ts"
+      ]
+    },
+    {
+      "path": "fonts/noto-sans-arabic.woff2",
+      "size": 53120,
+      "used": true,
+      "sources": [
+        "code: game/src/main.ts"
+      ]
+    },
+    {
+      "path": "icon.png",
+      "size": 1095905,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/back.png",
+      "size": 3840,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/bulb.png",
+      "size": 5673,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/check.png",
+      "size": 4583,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/ConfirmExitPopup.ts",
+        "code: game/src/popups/LanguagePopup.ts"
+      ]
+    },
+    {
+      "path": "icons/chevron-left.png",
+      "size": 4727,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/chevron-right.png",
+      "size": 4729,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/clock.png",
+      "size": 7851,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/close.png",
+      "size": 3712,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/ConfirmExitPopup.ts",
+        "code: game/src/popups/InfoPopup.ts",
+        "code: game/src/popups/LanguagePopup.ts",
+        "code: game/src/popups/PauseMenuPopup.ts",
+        "code: game/src/popups/SettingsPopup.ts"
+      ]
+    },
+    {
+      "path": "icons/coin.png",
+      "size": 7731,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/forward.png",
+      "size": 4172,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/fullscreen-enter.png",
+      "size": 3235,
+      "used": true,
+      "sources": [
+        "code: game/src/screens/MainMenuScreen.ts",
+        "layout: game/layouts/main-menu.layout.json"
+      ]
+    },
+    {
+      "path": "icons/fullscreen-exit.png",
+      "size": 3277,
+      "used": true,
+      "sources": [
+        "code: game/src/screens/MainMenuScreen.ts"
+      ]
+    },
+    {
+      "path": "icons/globe.png",
+      "size": 10610,
+      "used": true,
+      "sources": [
+        "framework: framework/src/ui/components/LanguageSwitchButton.ts"
+      ]
+    },
+    {
+      "path": "icons/heart.png",
+      "size": 3986,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/home.png",
+      "size": 3552,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/PauseMenuPopup.ts"
+      ]
+    },
+    {
+      "path": "icons/info.png",
+      "size": 3178,
+      "used": true,
+      "sources": [
+        "layout: game/layouts/main-menu.layout.json"
+      ]
+    },
+    {
+      "path": "icons/lock.png",
+      "size": 3781,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/menu.png",
+      "size": 2928,
+      "used": true,
+      "sources": [
+        "layout: game/layouts/game-scene.layout.json"
+      ]
+    },
+    {
+      "path": "icons/moon.png",
+      "size": 5904,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/music-off.png",
+      "size": 6583,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/SettingsPopup.ts"
+      ]
+    },
+    {
+      "path": "icons/music-on.png",
+      "size": 3613,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/SettingsPopup.ts"
+      ]
+    },
+    {
+      "path": "icons/new-document.png",
+      "size": 6467,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/pause.png",
+      "size": 2369,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/play.png",
+      "size": 3830,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/PauseMenuPopup.ts",
+        "code: game/src/screens/MainMenuScreen.ts"
+      ]
+    },
+    {
+      "path": "icons/power.png",
+      "size": 6127,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/restart.png",
+      "size": 5829,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/rotate-device.png",
+      "size": 9520,
+      "used": true,
+      "sources": [
+        "framework: framework/src/core/App.ts"
+      ]
+    },
+    {
+      "path": "icons/search.png",
+      "size": 5387,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/settings.png",
+      "size": 5392,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/PauseMenuPopup.ts",
+        "layout: game/layouts/main-menu.layout.json"
+      ]
+    },
+    {
+      "path": "icons/shop.png",
+      "size": 5640,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/sound-off.png",
+      "size": 5081,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/SettingsPopup.ts"
+      ]
+    },
+    {
+      "path": "icons/sound-on.png",
+      "size": 4990,
+      "used": true,
+      "sources": [
+        "code: game/src/popups/SettingsPopup.ts"
+      ]
+    },
+    {
+      "path": "icons/star.png",
+      "size": 5019,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/sun.png",
+      "size": 7439,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/tap.png",
+      "size": 5470,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "icons/trophy.png",
+      "size": 4605,
+      "used": false,
+      "sources": []
+    },
+    {
+      "path": "splash/background.png",
+      "size": 1567842,
+      "used": true,
+      "sources": [
+        "code: game/src/main.ts",
+        "config: game/game.config.json"
+      ]
+    }
+  ],
+  "missingFromDisk": [],
+  "unusedOnDisk": [
+    "icons/back.png",
+    "icons/bulb.png",
+    "icons/chevron-left.png",
+    "icons/chevron-right.png",
+    "icons/clock.png",
+    "icons/coin.png",
+    "icons/forward.png",
+    "icons/heart.png",
+    "icons/lock.png",
+    "icons/moon.png",
+    "icons/new-document.png",
+    "icons/pause.png",
+    "icons/power.png",
+    "icons/restart.png",
+    "icons/search.png",
+    "icons/shop.png",
+    "icons/star.png",
+    "icons/sun.png",
+    "icons/tap.png",
+    "icons/trophy.png"
+  ]
+}

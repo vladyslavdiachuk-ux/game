@@ -1,0 +1,132 @@
+{
+  "$schema": "../framework/schemas/game.config.schema.json",
+  "gameId": "asmr-ice-cream",
+  "version": "0.0.1",
+  "studioName": "Qplaze",
+  "renderer": "pixi+three",
+  "referenceResolution": {
+    "width": 1080,
+    "height": 1920
+  },
+  "orientation": "portrait",
+  "scaleMode": "fit",
+  "audio": {
+    "clickSound": "audio/click.mp3",
+    "menuMusic": "audio/menu-music.mp3"
+  },
+  "colors": {
+    "_designNotes": "Hue-aware darks: innerBorder и text.stroke для каждой группы — НЕ #000000, а очень тёмная версия fillPrimary той же группы (HSL L≈6-10%, опционально S -20-30%). Чистый чёрный 'отлепляет' элемент. См. docs/04-game-config.md.",
+    "buttonPrimary": {
+      "outerBorder": "#ffffff",
+      "innerBorder": "#3a1a04",
+      "fillPrimary": "#ffd84a",
+      "fillSecondary": "#ff8a3d",
+      "highlight": "#ffffff",
+      "outerBorderWidth": 5,
+      "innerBorderWidth": 5,
+      "cornerRadius": 56,
+      "text": {
+        "fill": "#ffffff",
+        "stroke": "#3a1a04",
+        "strokeWidth": 6
+      }
+    },
+    "buttonIcon": {
+      "outerBorder": "#ffffff",
+      "innerBorder": "#1f0815",
+      "fillPrimary": "#e85a92",
+      "fillSecondary": "#a52858",
+      "highlight": "#ffffff",
+      "outerBorderWidth": 4,
+      "innerBorderWidth": 4,
+      "cornerRadius": 40,
+      "iconColor": "#ffffff",
+      "iconScale": 0.675
+    },
+    "buttonContinue": {
+      "outerBorder": "#ffffff",
+      "innerBorder": "#0a1f13",
+      "fillPrimary": "#5fd093",
+      "fillSecondary": "#34a05e",
+      "highlight": "#ffffff",
+      "outerBorderWidth": 4,
+      "innerBorderWidth": 4,
+      "cornerRadius": 40,
+      "iconColor": "#ffffff",
+      "iconScale": 0.675
+    },
+    "buttonExit": {
+      "outerBorder": "#ffffff",
+      "innerBorder": "#1f0508",
+      "fillPrimary": "#e8536c",
+      "fillSecondary": "#a32238",
+      "highlight": "#ffffff",
+      "outerBorderWidth": 4,
+      "innerBorderWidth": 4,
+      "cornerRadius": 40,
+      "iconColor": "#ffffff",
+      "iconScale": 0.675
+    },
+    "buttonLanguage": {
+      "outerBorder": "#ffffff",
+      "innerBorder": "#160a1c",
+      "fillPrimary": "#b36ed6",
+      "fillSecondary": "#6c2e91",
+      "highlight": "#ffffff",
+      "outerBorderWidth": 5,
+      "innerBorderWidth": 5,
+      "iconColor": "#ffffff",
+      "text": {
+        "fill": "#ffffff",
+        "stroke": "#160a1c",
+        "strokeWidth": 5
+      }
+    },
+    "progressBar": {
+      "outerBorder": "#ffffff",
+      "innerBorder": "#291f00",
+      "track": "#141414",
+      "fillPrimary": "#ffcc00",
+      "fillSecondary": "#ff9500",
+      "highlight": "#ffffff"
+    },
+    "progressText": {
+      "fill": "#ffffff",
+      "stroke": "#291f00",
+      "strokeWidth": 6
+    },
+    "popup": {
+      "bgTop": "#345687",
+      "bgBottom": "#1d3d6b",
+      "borderColor": "#ffffff",
+      "borderWidth": 6,
+      "cornerRadius": 36,
+      "closeIconColor": "#ffffff",
+      "overlayColor": "#000000",
+      "overlayAlpha": 0.66
+    },
+    "appBackground": "#1a0a12",
+    "loadingBackground": {
+      "type": "image",
+      "texture": "splash/background.png",
+      "fit": "cover"
+    },
+    "mainMenuBackground": {
+      "type": "linear",
+      "angle": 0,
+      "stops": [
+        { "offset": 0, "color": "#ffc1dc" },
+        { "offset": 1, "color": "#ff6d9d" }
+      ]
+    },
+    "gameSceneBackground": {
+      "type": "linear",
+      "angle": 0,
+      "stops": [
+        { "offset": 0, "color": "#ffc1dc" },
+        { "offset": 0.55, "color": "#f48a9e" },
+        { "offset": 1, "color": "#d63872" }
+      ]
+    }
+  }
+}
